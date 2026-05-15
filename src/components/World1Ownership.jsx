@@ -116,8 +116,8 @@ export default function World1Ownership({ onComplete }) {
             </motion.div>
             <div className="flex-1">
               <div className="speech-bubble mb-6">
-                <p className="font-fredoka text-2xl">
-                  "I want to build the BIGGEST toy company in India!"
+                <p className="font-poppins text-2xl px-4 mt-2 text-color-[#FF6B35]">
+                  "I want to build the BIGGEST toy company in World!"
                 </p>
               </div>
               <div className="flex items-center gap-4 mt-8">
